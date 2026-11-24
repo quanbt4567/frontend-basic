@@ -1,0 +1,27 @@
+.container {
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+}
+
+.row {
+    flex-direction: row;
+}
+
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.column-reverse {
+    flex-direction: column-reverse;
+}
+
+.container div {
+    background-color: lightblue;
+    border: 1px solid black;
+    padding: 20px;
+}
